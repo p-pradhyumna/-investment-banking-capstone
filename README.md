@@ -1,4 +1,3 @@
-# -investment-banking-capstone
 📌 Project Title
 Investment Banking Deal Pipeline Management Portal
 📖 Project Overview
